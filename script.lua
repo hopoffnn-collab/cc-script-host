@@ -15,4 +15,4 @@ local function d(s)
     return string.char(c)
   end))
 end
-loadstring(d("PLACEHOLDER"))()
+loadstring(d("test"))()
